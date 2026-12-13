@@ -3,132 +3,163 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07111f">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="M3 Fellowship take-home assessment presentation by Antiqa Jalilova.">
   <title>M3 Fellowship | Antiqa Jalilova</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="ambient ambient-one" aria-hidden="true"></div>
-  <div class="ambient ambient-two" aria-hidden="true"></div>
   <header class="topbar">
-    <a class="wordmark" href="#slide-1" aria-label="M3 presentation home"><span class="wordmark-mark">M3</span><span>FELLOWSHIP / TAKE-HOME</span></a>
-    <div class="top-actions">
-      <span class="deck-status"><i></i> ASSESSMENT DECK</span><span class="author-chip">ANTIQA JALILOVA</span>
-      <button class="icon-button" id="fullscreen" type="button" aria-label="Toggle fullscreen" title="Fullscreen">⛶</button>
-    </div>
+    <a class="brand" href="#slide-1"><span class="brand-mark">M3</span><span>M3 FELLOWSHIP</span></a>
+    <div class="top-actions"><span class="deck-label">TAKE-HOME ASSESSMENT</span><span class="author-chip">ANTIQA JALILOVA</span><button class="icon-button" id="fullscreen" type="button" aria-label="Toggle fullscreen">⛶</button></div>
   </header>
 
   <main class="stage" id="stage" aria-live="polite">
-    <section class="slide active" id="slide-1" aria-label="Slide 1 of 8">
-      <div class="slide-kicker"><span>01</span><span>INTRODUCTION</span></div>
-      <div class="cover-layout">
-        <div>
-          <p class="eyebrow">M3 FELLOWSHIP · TAKE-HOME ASSESSMENT</p>
-          <h1 class="cover-title">M3 Fellowship<br><em>Assessment.</em></h1>
-          <p class="cover-subtitle">An evidence-led technical analysis and security assessment.</p>
-          <div class="cover-meta"><span>ANTIQA JALILOVA</span><b></b><span>DECEMBER 2026</span></div>
-        </div>
-        <div class="cover-art" aria-hidden="true">
-          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
-          <div class="core"><span>M3</span><small>ANALYSE<br>·<br>SECURE</small></div>
-          <span class="node node-a"></span><span class="node node-b"></span><span class="node node-c"></span>
-          <span class="orbit-label orbit-label-a">THREAT MODEL</span><span class="orbit-label orbit-label-b">EVIDENCE</span><span class="orbit-label orbit-label-c">MITIGATION</span>
-          <span class="signal-line signal-line-a"></span><span class="signal-line signal-line-b"></span>
-        </div>
+    <section class="slide cover active" id="slide-1" aria-label="Slide 1 of 8">
+      <div class="cover-copy">
+        <span class="eyebrow"><i></i> M3 FELLOWSHIP · DECEMBER 2026</span>
+        <h1>Technical<br><span>Assessment</span></h1>
+        <p class="cover-intro">An evidence-led analysis of system behaviour, security risks, and practical safeguards.</p>
+        <div class="cover-byline"><strong>ANTIQA JALILOVA</strong><span></span><small>TAKE-HOME PRESENTATION</small></div>
       </div>
-      <p class="bottom-note">A structured analysis · Evidence-led recommendations</p>
+      <div class="hero-robot" aria-label="Illustration of an artificial intelligence robot">
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <svg class="robot-svg" viewBox="0 0 430 430" role="img" aria-label="Friendly white robot with blue circuit details">
+          <defs>
+            <linearGradient id="robotShell" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dceeff"/></linearGradient>
+            <linearGradient id="robotBlue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5fc9f5"/><stop offset="1" stop-color="#246bc5"/></linearGradient>
+            <filter id="robotShadow"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#6ba9df" flood-opacity=".22"/></filter>
+          </defs>
+          <g class="robot-float" filter="url(#robotShadow)">
+            <path d="M119 281 Q75 296 71 357 Q68 379 91 383 L142 385 L164 326Z" fill="url(#robotShell)" stroke="#b5d8f4" stroke-width="5"/>
+            <path d="M311 281 Q355 296 359 357 Q362 379 339 383 L288 385 L266 326Z" fill="url(#robotShell)" stroke="#b5d8f4" stroke-width="5"/>
+            <rect x="127" y="250" width="176" height="137" rx="62" fill="url(#robotShell)" stroke="#b5d8f4" stroke-width="5"/>
+            <rect x="155" y="276" width="120" height="82" rx="34" fill="#eaf6ff"/>
+            <path d="M178 319h25m25 0h25" stroke="#62aee8" stroke-width="7" stroke-linecap="round"/>
+            <rect x="86" y="87" width="258" height="205" rx="88" fill="url(#robotShell)" stroke="#a9cfee" stroke-width="6"/>
+            <rect x="112" y="119" width="206" height="139" rx="61" fill="#173e6b"/>
+            <rect x="127" y="134" width="176" height="109" rx="48" fill="#dff3ff"/>
+            <ellipse cx="169" cy="185" rx="13" ry="18" fill="#2b82cf" class="robot-eye"/>
+            <ellipse cx="261" cy="185" rx="13" ry="18" fill="#2b82cf" class="robot-eye"/>
+            <path d="M188 215 Q215 238 242 215" fill="none" stroke="#4b9cdb" stroke-width="6" stroke-linecap="round"/>
+            <path d="M215 87V55" stroke="#8dbfe8" stroke-width="8" stroke-linecap="round"/>
+            <circle cx="215" cy="45" r="17" fill="url(#robotBlue)"/>
+            <path d="M86 169H60M344 169h26" stroke="#8dbfe8" stroke-width="10" stroke-linecap="round"/>
+            <circle cx="57" cy="169" r="13" fill="#55b8ed"/><circle cx="373" cy="169" r="13" fill="#55b8ed"/>
+            <path d="M112 151l-25-20m231 20 25-20M140 278l-19 24m169-24 19 24" stroke="#54a9e2" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="145" cy="153" r="5" fill="#fff"/><circle cx="285" cy="153" r="5" fill="#fff"/>
+          </g>
+          <g class="circuit-lines" fill="none" stroke="#54a9e2" stroke-width="3" stroke-linecap="round">
+            <path d="M42 90h45l20 20M340 91h-35l-18 18M45 280h44l18-18M384 281h-40l-18-18"/>
+            <path d="M61 90v-20m279 21v-22M45 280v25m339-24v26"/>
+          </g>
+          <g fill="#4c9dd9"><circle cx="42" cy="90" r="5"/><circle cx="340" cy="91" r="5"/><circle cx="45" cy="280" r="5"/><circle cx="384" cy="281" r="5"/></g>
+        </svg>
+        <div class="floating-label label-top"><b>01</b><span>ANALYSE</span></div>
+        <div class="floating-label label-bottom"><b>02</b><span>IMPROVE</span></div>
+      </div>
+      <div class="cover-footer"><span>RESEARCH · REASONING · RECOMMENDATIONS</span><span>01 / 08</span></div>
     </section>
 
     <section class="slide" id="slide-2" aria-label="Slide 2 of 8">
-      <div class="slide-kicker"><span>02</span><span>PROBLEM & APPROACH</span></div>
-      <h2>What are we trying to solve?</h2>
+      <div class="slide-heading"><span class="section-number">01</span><div><p class="eyebrow">FRAMING THE TASK</p><h2>What are we trying to solve?</h2></div></div>
       <p class="lead">[State the central task in your own words. What decision or question should this presentation answer?]</p>
-      <div class="three-grid">
-        <article class="panel"><span class="panel-index">A / SCOPE</span><h3>[What is in scope?]</h3><p>[Define the system, actors, and boundaries relevant to the task.]</p></article>
-        <article class="panel"><span class="panel-index">B / METHOD</span><h3>[How will you analyse it?]</h3><p>[Name the evidence and reasoning approach you will use.]</p></article>
-        <article class="panel"><span class="panel-index">C / OUTPUT</span><h3>[What does success look like?]</h3><p>[Describe the decision, finding, or practical outcome needed.]</p></article>
+      <div class="numbered-cards">
+        <article class="number-card blue-card"><div class="round-icon"><svg viewBox="0 0 48 48"><path d="M8 13h32v23H8zM15 8h18M17 20h14M17 27h9" /></svg></div><span class="card-no">01</span><h3>Scope</h3><p>[Define the system, actors, and boundaries relevant to the task.]</p></article>
+        <article class="number-card cyan-card"><div class="round-icon"><svg viewBox="0 0 48 48"><circle cx="21" cy="21" r="12"/><path d="m30 30 10 10M16 21l4 4 7-8"/></svg></div><span class="card-no">02</span><h3>Method</h3><p>[Name the evidence and reasoning approach you will use.]</p></article>
+        <article class="number-card orange-card"><div class="round-icon"><svg viewBox="0 0 48 48"><path d="M9 37V11h30v26zM16 30l6-7 5 4 7-9"/></svg></div><span class="card-no">03</span><h3>Outcome</h3><p>[Describe the decision, finding, or practical outcome needed.]</p></article>
       </div>
-      <p class="bottom-note">Keep the framing precise. Separate facts from assumptions.</p>
+      <div class="bottom-caption">A clear question leads to a useful technical assessment.</div>
     </section>
 
     <section class="slide" id="slide-3" aria-label="Slide 3 of 8">
-      <div class="slide-kicker"><span>03</span><span>CONTEXT & EVIDENCE</span></div>
-      <h2>What do we know?</h2>
+      <div class="slide-heading"><span class="section-number">02</span><div><p class="eyebrow">CONTEXT & EVIDENCE</p><h2>What do we know?</h2></div></div>
       <p class="lead">[Summarise only the background facts that are necessary to understand your analysis.]</p>
-      <div class="evidence-layout">
-        <div class="evidence-list">
-          <div class="evidence-item"><span class="evidence-number">01</span><div><h3>[Key observation]</h3><p>[Evidence, source, or example. Include a citation or link.]</p></div></div>
-          <div class="evidence-item"><span class="evidence-number">02</span><div><h3>[Second observation]</h3><p>[Evidence, source, or example. Include a citation or link.]</p></div></div>
-          <div class="evidence-item"><span class="evidence-number">03</span><div><h3>[Third observation]</h3><p>[Evidence, source, or example. Include a citation or link.]</p></div></div>
+      <div class="evidence-board">
+        <div class="evidence-points">
+          <article class="evidence-point"><span class="point-icon blue"><svg viewBox="0 0 48 48"><path d="M24 7 41 17v14L24 41 7 31V17zM17 24l5 5 10-11"/></svg></span><div><small>OBSERVATION 01</small><h3>[Key observation]</h3><p>[Evidence, source, or example. Include a citation or link.]</p></div></article>
+          <article class="evidence-point"><span class="point-icon cyan"><svg viewBox="0 0 48 48"><path d="M8 36h32M12 32V20h7v12m5 0V11h7v21m5 0V17h7v15"/></svg></span><div><small>OBSERVATION 02</small><h3>[Second observation]</h3><p>[Evidence, source, or example. Include a citation or link.]</p></div></article>
+          <article class="evidence-point"><span class="point-icon orange"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><path d="M24 15v10l7 4"/></svg></span><div><small>OBSERVATION 03</small><h3>[Third observation]</h3><p>[Evidence, source, or example. Include a citation or link.]</p></div></article>
         </div>
-        <aside class="side-note"><span class="panel-index">IMPORTANT DISTINCTION</span><strong>[Fact vs. interpretation]</strong><p>[What is directly supported by evidence, and what remains uncertain or inferred?]</p></aside>
+        <aside class="fact-panel"><div class="fact-illustration"><div class="fact-ring"></div><span>!</span></div><small>IMPORTANT DISTINCTION</small><h3>Fact vs.<br>interpretation</h3><p>[What is directly supported by evidence, and what remains uncertain or inferred?]</p></aside>
       </div>
-      <p class="bottom-note">Use short citations on the slide; keep full references in speaker notes or a final references slide.</p>
+      <div class="bottom-caption">Keep sources visible. Distinguish confirmed facts from interpretation.</div>
     </section>
 
     <section class="slide" id="slide-4" aria-label="Slide 4 of 8">
-      <div class="slide-kicker"><span>04</span><span>TECHNICAL ANALYSIS</span></div>
-      <h2>How does the system behave?</h2>
+      <div class="slide-heading"><span class="section-number">03</span><div><p class="eyebrow">TECHNICAL ANALYSIS</p><h2>How does the system behave?</h2></div></div>
       <p class="lead">[Explain the relevant system components and how they interact. Keep the diagram specific to the task.]</p>
-      <div class="diagram">
-        <div class="diagram-node"><span>01</span><strong>[Component / actor]</strong><small>[Role or responsibility]</small></div>
-        <div class="diagram-link"><i></i><span>[input / action]</span></div>
-        <div class="diagram-node highlight"><span>02</span><strong>[Component / boundary]</strong><small>[Role or responsibility]</small></div>
-        <div class="diagram-link"><i></i><span>[output / effect]</span></div>
-        <div class="diagram-node"><span>03</span><strong>[Outcome / target]</strong><small>[Expected or observed result]</small></div>
+      <div class="process-flow">
+        <article class="process-step"><div class="process-icon"><svg viewBox="0 0 48 48"><circle cx="24" cy="15" r="7"/><path d="M10 39c1-9 6-14 14-14s13 5 14 14M7 8l5-4m29 4-5-4"/></svg></div><span>STEP 01</span><h3>[Component / actor]</h3><p>[Role or responsibility]</p></article>
+        <div class="flow-arrow"><i></i><small>[INPUT / ACTION]</small></div>
+        <article class="process-step featured-step"><div class="process-icon"><svg viewBox="0 0 48 48"><path d="M24 5 40 14v20L24 43 8 34V14zM17 24l5 5 10-12"/></svg></div><span>STEP 02</span><h3>[Component / boundary]</h3><p>[Role or responsibility]</p></article>
+        <div class="flow-arrow"><i></i><small>[OUTPUT / EFFECT]</small></div>
+        <article class="process-step"><div class="process-icon"><svg viewBox="0 0 48 48"><path d="M8 10h32v28H8zM15 18h18M15 25h18M15 32h10"/></svg></div><span>STEP 03</span><h3>[Outcome / target]</h3><p>[Expected or observed result]</p></article>
       </div>
-      <div class="analysis-callout"><span class="callout-icon">↳</span><p><strong>Analysis:</strong> [Explain the most important interaction, failure point, or security boundary.]</p></div>
-      <p class="bottom-note">Replace the generic flow with a diagram that directly supports your argument.</p>
+      <div class="insight-strip"><span class="insight-mark">i</span><p><strong>Key interaction:</strong> [Explain the most important interaction, failure point, or security boundary.]</p></div>
+      <div class="bottom-caption">Replace the generic flow with a diagram that directly supports your argument.</div>
     </section>
 
     <section class="slide" id="slide-5" aria-label="Slide 5 of 8">
-      <div class="slide-kicker"><span>05</span><span>ROOT CAUSE & FAILURE MODES</span></div>
-      <h2>Why could this fail?</h2>
+      <div class="slide-heading"><span class="section-number">04</span><div><p class="eyebrow">ROOT CAUSE & FAILURE MODES</p><h2>Why could this fail?</h2></div></div>
       <p class="lead">[Identify the underlying causes, not just the visible symptoms.]</p>
-      <div class="cause-layout">
-        <div class="cause-main"><span class="panel-index">PRIMARY FAILURE MODE</span><h3>[Name the central failure mode]</h3><p>[Explain the causal chain: trigger → system behaviour → consequence.]</p><div class="cause-tag">[Evidence that supports this explanation]</div></div>
-        <div class="cause-secondary"><div><span>RISK 01</span><p>[Related risk or contributing factor]</p></div><div><span>RISK 02</span><p>[Related risk or contributing factor]</p></div><div><span>UNCERTAINTY</span><p>[What cannot yet be concluded?]</p></div></div>
+      <div class="failure-layout">
+        <div class="failure-main"><div class="failure-symbol"><svg viewBox="0 0 64 64"><path d="M32 6 58 52H6z"/><path d="M32 22v14m0 8v1"/></svg></div><small>PRIMARY FAILURE MODE</small><h3>[Name the central failure mode]</h3><p>[Explain the causal chain: trigger → system behaviour → consequence.]</p><div class="evidence-chip">[Evidence that supports this explanation]</div></div>
+        <div class="risk-stack">
+          <article><span class="risk-bubble">01</span><div><small>CONTRIBUTING FACTOR</small><p>[Related risk or contributing factor]</p></div></article>
+          <article><span class="risk-bubble">02</span><div><small>SECONDARY RISK</small><p>[Related risk or contributing factor]</p></div></article>
+          <article><span class="risk-bubble pale">?</span><div><small>UNCERTAINTY</small><p>[What cannot yet be concluded?]</p></div></article>
+        </div>
       </div>
-      <p class="bottom-note">Avoid claiming causation when the evidence supports only correlation or a plausible hypothesis.</p>
+      <div class="bottom-caption">Do not claim causation when the evidence supports only a hypothesis.</div>
     </section>
 
     <section class="slide" id="slide-6" aria-label="Slide 6 of 8">
-      <div class="slide-kicker"><span>06</span><span>RECOMMENDED SOLUTION</span></div>
-      <h2>What should change?</h2>
+      <div class="slide-heading"><span class="section-number">05</span><div><p class="eyebrow">RECOMMENDED SOLUTION</p><h2>What should change?</h2></div></div>
       <p class="lead">[Present the smallest set of changes that meaningfully reduces the identified risk.]</p>
-      <div class="solution-list">
-        <div class="solution-row"><span class="solution-number">01</span><div><h3>[Recommendation one]</h3><p>[What to implement, where it applies, and why it addresses the cause.]</p></div><span class="priority">PRIORITY 1</span></div>
-        <div class="solution-row"><span class="solution-number">02</span><div><h3>[Recommendation two]</h3><p>[What to implement, where it applies, and why it addresses the cause.]</p></div><span class="priority">PRIORITY 2</span></div>
-        <div class="solution-row"><span class="solution-number">03</span><div><h3>[Recommendation three]</h3><p>[What to implement, where it applies, and why it addresses the cause.]</p></div><span class="priority">PRIORITY 3</span></div>
+      <div class="roadmap">
+        <article class="roadmap-step"><div class="roadmap-icon icon-blue"><svg viewBox="0 0 48 48"><path d="M24 6 40 15v18L24 42 8 33V15zM16 24h16M24 16v16"/></svg></div><div class="roadmap-content"><span>PHASE 01 · HIGHEST PRIORITY</span><h3>[Recommendation one]</h3><p>[What to implement, where it applies, and why it addresses the cause.]</p></div><div class="roadmap-rank">01</div></article>
+        <article class="roadmap-step"><div class="roadmap-icon icon-cyan"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><path d="M15 24h18M24 15v18"/></svg></div><div class="roadmap-content"><span>PHASE 02 · NEXT STEP</span><h3>[Recommendation two]</h3><p>[What to implement, where it applies, and why it addresses the cause.]</p></div><div class="roadmap-rank">02</div></article>
+        <article class="roadmap-step"><div class="roadmap-icon icon-orange"><svg viewBox="0 0 48 48"><path d="M10 35 21 24l7 7 11-15M30 16h9v9"/></svg></div><div class="roadmap-content"><span>PHASE 03 · CONTINUOUS</span><h3>[Recommendation three]</h3><p>[What to implement, where it applies, and why it addresses the cause.]</p></div><div class="roadmap-rank">03</div></article>
       </div>
-      <p class="bottom-note">Tie every recommendation to a specific failure mode or piece of evidence.</p>
+      <div class="bottom-caption">Tie each recommendation to a specific failure mode or piece of evidence.</div>
     </section>
 
     <section class="slide" id="slide-7" aria-label="Slide 7 of 8">
-      <div class="slide-kicker"><span>07</span><span>VALIDATION & LIMITATIONS</span></div>
-      <h2>How would we know it works?</h2>
+      <div class="slide-heading"><span class="section-number">06</span><div><p class="eyebrow">VALIDATION & LIMITATIONS</p><h2>How would we know it works?</h2></div></div>
       <p class="lead">[Describe how you would test the recommendations and what could still go wrong.]</p>
-      <div class="validation-grid">
-        <article class="panel"><span class="panel-index">TEST</span><h3>[Evaluation method]</h3><p>[Test setup, scenarios, and what the test should measure.]</p></article>
-        <article class="panel"><span class="panel-index">SUCCESS SIGNAL</span><h3>[Measurable outcome]</h3><p>[What observable result would demonstrate improvement?]</p></article>
-        <article class="panel warning-panel"><span class="panel-index">LIMITATION</span><h3>[Residual risk]</h3><p>[What remains uncertain, costly, or outside the proposed solution?]</p></article>
+      <div class="validation-layout">
+        <article class="validation-card"><div class="validation-icon blue"><svg viewBox="0 0 48 48"><path d="M8 8h32v32H8zM15 17h18M15 24h18M15 31h10"/></svg></div><small>TEST</small><h3>[Evaluation method]</h3><p>[Test setup, scenarios, and what the test should measure.]</p></article>
+        <article class="validation-card"><div class="validation-icon cyan"><svg viewBox="0 0 48 48"><path d="M8 34 19 23l7 7 14-17M31 13h9v9"/></svg></div><small>SUCCESS SIGNAL</small><h3>[Measurable outcome]</h3><p>[What observable result would demonstrate improvement?]</p></article>
+        <article class="validation-card limitation"><div class="validation-icon orange"><svg viewBox="0 0 48 48"><path d="M24 6 43 40H5zM24 18v10m0 6v1"/></svg></div><small>LIMITATION</small><h3>[Residual risk]</h3><p>[What remains uncertain, costly, or outside the proposed solution?]</p></article>
       </div>
-      <div class="analysis-callout"><span class="callout-icon">!</span><p><strong>Open question:</strong> [Name the most important unanswered question or next experiment.]</p></div>
-      <p class="bottom-note">A good proposal includes a way to discover when it is not working.</p>
+      <div class="question-band"><b>?</b><p><strong>Open question:</strong> [Name the most important unanswered question or next experiment.]</p></div>
+      <div class="bottom-caption">A good proposal includes a way to discover when it is not working.</div>
     </section>
 
-    <section class="slide" id="slide-8" aria-label="Slide 8 of 8">
-      <div class="slide-kicker"><span>08</span><span>CONCLUSION</span></div>
-      <div class="closing-layout">
-        <div><p class="eyebrow">THE TAKEAWAY</p><h2 class="closing-title">[One clear<br><em>conclusion.</em>]</h2><p class="lead">[In two or three sentences, state what matters most and why your recommendation follows from the evidence.]</p></div>
-        <div class="closing-card"><span class="panel-index">IN ONE MINUTE</span><div><small>THE PROBLEM</small><strong>[Core problem]</strong></div><div><small>THE CHANGE</small><strong>[Most important action]</strong></div><div><small>THE BENEFIT</small><strong>[Expected improvement]</strong></div></div>
+    <section class="slide closing" id="slide-8" aria-label="Slide 8 of 8">
+      <div class="closing-robot">
+        <div class="closing-halo"></div>
+        <svg viewBox="0 0 300 330" role="img" aria-label="Robot illustration">
+          <defs><linearGradient id="closeShell" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b7dcfa"/></linearGradient></defs>
+          <g class="closing-bot">
+            <rect x="57" y="58" width="186" height="160" rx="68" fill="url(#closeShell)" stroke="#91c6ef" stroke-width="5"/>
+            <rect x="77" y="80" width="146" height="116" rx="48" fill="#174c82"/>
+            <circle cx="119" cy="132" r="11" fill="#83d8ff"/><circle cx="181" cy="132" r="11" fill="#83d8ff"/>
+            <path d="M128 166q22 18 44 0" stroke="#83d8ff" stroke-width="6" fill="none" stroke-linecap="round"/>
+            <path d="M150 58V32" stroke="#a8d7fa" stroke-width="7" stroke-linecap="round"/><circle cx="150" cy="24" r="13" fill="#68c6f4"/>
+            <path d="M57 130H34m209 0h23" stroke="#9bcdf1" stroke-width="9" stroke-linecap="round"/>
+            <rect x="87" y="213" width="126" height="96" rx="42" fill="url(#closeShell)" stroke="#91c6ef" stroke-width="5"/>
+            <path d="M120 253h60" stroke="#65afe7" stroke-width="7" stroke-linecap="round"/>
+          </g>
+        </svg>
       </div>
-      <p class="bottom-note">Thank you · Questions</p>
+      <div class="closing-copy"><p class="eyebrow">THE TAKEAWAY</p><h2>[One clear<br><span>conclusion.</span>]</h2><p class="closing-lead">[In two or three sentences, state what matters most and why your recommendation follows from the evidence.]</p><div class="closing-summary"><div><small>THE PROBLEM</small><strong>[Core problem]</strong></div><div><small>THE CHANGE</small><strong>[Most important action]</strong></div><div><small>THE BENEFIT</small><strong>[Expected improvement]</strong></div></div><p class="thank-you">THANK YOU · QUESTIONS</p></div>
+      <div class="closing-footer">ANTIQA JALILOVA <span>·</span> M3 FELLOWSHIP</div>
     </section>
   </main>
 
@@ -137,6 +168,6 @@
     <div class="nav-controls"><button class="nav-button" id="prev" type="button" aria-label="Previous slide" disabled>←</button><div class="dots" id="dots" aria-label="Choose slide"></div><button class="nav-button next" id="next" type="button" aria-label="Next slide">→</button></div>
     <div class="keyboard-hint">USE <kbd>←</kbd> <kbd>→</kbd> TO NAVIGATE</div>
   </footer>
-  <noscript><p class="noscript">JavaScript is required for slide navigation. You can still scroll through all slides.</p></noscript>
+  <noscript><p class="noscript">JavaScript is required for slide navigation.</p></noscript>
 </body>
 </html>
