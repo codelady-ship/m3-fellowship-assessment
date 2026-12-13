@@ -270,3 +270,8 @@ kbd{padding:2px 5px;border:1px solid var(--line);border-radius:3px;background:#f
 .slide.active.replay .arch .c1 .tick{animation-delay:1.35s}.slide.active.replay .arch .c2 .tick{animation-delay:1.55s}.slide.active.replay .arch .c3 .tick{animation-delay:1.75s}.slide.active.replay .arch .c4 .tick{animation-delay:1.95s}.slide.active.replay .arch .c5 .tick{animation-delay:2.15s}
 .slide.active.replay .arch .s4{animation-delay:2.4s}.slide.active.replay .arch .s5{animation-delay:2.7s}.slide.active.replay .arch .s6{animation-delay:3s}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-delay:0s!important}.arch .tick{stroke-dashoffset:0}}
+.plain-list li b{display:block;color:var(--ink)}
+.plain-list li small{display:block;margin-top:2px;color:var(--muted);font-size:13px;line-height:1.4}
+.layer-stack{flex:1;max-width:620px}
+.layer{font-weight:500;line-height:1.4}
+.layer b{font-weight:800}
