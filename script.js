@@ -1,0 +1,64 @@
+(() => {
+  const slides = Array.from(document.querySelectorAll(".slide"));
+  const previous = document.getElementById("prev");
+  const next = document.getElementById("next");
+  const counter = document.getElementById("counter");
+  const progress = document.getElementById("progress");
+  const dots = document.getElementById("dots");
+  const fullscreen = document.getElementById("fullscreen");
+  let current = 0;
+
+  slides.forEach((slide, index) => {
+    const dot = document.createElement("button");
+    dot.className = "dot";
+    dot.type = "button";
+    dot.setAttribute("aria-label", `Go to slide ${index + 1}`);
+    dot.addEventListener("click", () => showSlide(index));
+    dots.appendChild(dot);
+  });
+
+  function showSlide(index) {
+    current = Math.max(0, Math.min(index, slides.length - 1));
+    slides.forEach((slide, i) => {
+      const active = i === current;
+      slide.classList.toggle("active", active);
+      slide.setAttribute("aria-hidden", String(!active));
+      slide.setAttribute("tabindex", active ? "0" : "-1");
+      dots.children[i].classList.toggle("active", active);
+      dots.children[i].setAttribute("aria-current", active ? "step" : "false");
+    });
+    previous.disabled = current === 0;
+    next.disabled = current === slides.length - 1;
+    counter.innerHTML = `${String(current + 1).padStart(2, "0")} <b>/</b> ${String(slides.length).padStart(2, "0")}`;
+    progress.style.width = `${((current + 1) / slides.length) * 100}%`;
+    history.replaceState(null, "", `#slide-${current + 1}`);
+  }
+
+  previous.addEventListener("click", () => showSlide(current - 1));
+  next.addEventListener("click", () => showSlide(current + 1));
+  document.addEventListener("keydown", (event) => {
+    if (["ArrowRight", "PageDown", " "].includes(event.key)) {
+      event.preventDefault();
+      showSlide(current + 1);
+    } else if (["ArrowLeft", "PageUp"].includes(event.key)) {
+      event.preventDefault();
+      showSlide(current - 1);
+    } else if (event.key === "Home") {
+      showSlide(0);
+    } else if (event.key === "End") {
+      showSlide(slides.length - 1);
+    }
+  });
+
+  fullscreen.addEventListener("click", async () => {
+    try {
+      if (!document.fullscreenElement) await document.documentElement.requestFullscreen();
+      else await document.exitFullscreen();
+    } catch (error) {
+      console.warn("Fullscreen is unavailable in this browser.", error);
+    }
+  });
+
+  const initial = Number(location.hash.replace("#slide-", ""));
+  showSlide(Number.isInteger(initial) && initial > 0 ? initial - 1 : 0);
+})();
