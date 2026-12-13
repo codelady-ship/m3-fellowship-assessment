@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Editable presentation starter for the M3 Fellowship take-home assessment.">
+  <title>M3 Fellowship — Presentation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#slide-1" aria-label="M3 presentation home"><span class="wordmark-mark">M3</span><span>FELLOWSHIP / TAKE-HOME</span></a>
+    <div class="top-actions">
+      <span class="deck-status"><i></i> DRAFT TEMPLATE</span>
+      <button class="icon-button" id="fullscreen" type="button" aria-label="Toggle fullscreen" title="Fullscreen">⛶</button>
+    </div>
+  </header>
+
+  <main class="stage" id="stage" aria-live="polite">
+    <section class="slide active" id="slide-1" aria-label="Slide 1 of 8">
+      <div class="slide-kicker"><span>01</span><span>INTRODUCTION</span></div>
+      <div class="cover-layout">
+        <div>
+          <p class="eyebrow">M3 FELLOWSHIP · TAKE-HOME ASSESSMENT</p>
+          <h1 class="cover-title">[Presentation<br><em>title goes here.</em>]</h1>
+          <p class="cover-subtitle">[One-sentence description of the question or problem you are addressing.]</p>
+          <div class="cover-meta"><span>[Your name]</span><b></b><span>December 2026</span></div>
+        </div>
+        <div class="cover-art" aria-hidden="true">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+          <div class="core"><span>M3</span><small>ANALYSE<br>·<br>SECURE</small></div>
+          <span class="node node-a"></span><span class="node node-b"></span><span class="node node-c"></span>
+        </div>
+      </div>
+      <p class="bottom-note">A structured analysis · Evidence-led recommendations</p>
+    </section>
+
+    <section class="slide" id="slide-2" aria-label="Slide 2 of 8">
+      <div class="slide-kicker"><span>02</span><span>PROBLEM & APPROACH</span></div>
+      <h2>What are we trying to solve?</h2>
+      <p class="lead">[State the central task in your own words. What decision or question should this presentation answer?]</p>
+      <div class="three-grid">
+        <article class="panel"><span class="panel-index">A / SCOPE</span><h3>[What is in scope?]</h3><p>[Define the system, actors, and boundaries relevant to the task.]</p></article>
+        <article class="panel"><span class="panel-index">B / METHOD</span><h3>[How will you analyse it?]</h3><p>[Name the evidence and reasoning approach you will use.]</p></article>
+        <article class="panel"><span class="panel-index">C / OUTPUT</span><h3>[What does success look like?]</h3><p>[Describe the decision, finding, or practical outcome needed.]</p></article>
+      </div>
+      <p class="bottom-note">Keep the framing precise. Separate facts from assumptions.</p>
+    </section>
+
+    <section class="slide" id="slide-3" aria-label="Slide 3 of 8">
+      <div class="slide-kicker"><span>03</span><span>CONTEXT & EVIDENCE</span></div>
+      <h2>What do we know?</h2>
+      <p class="lead">[Summarise only the background facts that are necessary to understand your analysis.]</p>
+      <div class="evidence-layout">
+        <div class="evidence-list">
+          <div class="evidence-item"><span class="evidence-number">01</span><div><h3>[Key observation]</h3><p>[Evidence, source, or example. Include a citation or link.]</p></div></div>
+          <div class="evidence-item"><span class="evidence-number">02</span><div><h3>[Second observation]</h3><p>[Evidence, source, or example. Include a citation or link.]</p></div></div>
+          <div class="evidence-item"><span class="evidence-number">03</span><div><h3>[Third observation]</h3><p>[Evidence, source, or example. Include a citation or link.]</p></div></div>
+        </div>
+        <aside class="side-note"><span class="panel-index">IMPORTANT DISTINCTION</span><strong>[Fact vs. interpretation]</strong><p>[What is directly supported by evidence, and what remains uncertain or inferred?]</p></aside>
+      </div>
+      <p class="bottom-note">Use short citations on the slide; keep full references in speaker notes or a final references slide.</p>
+    </section>
+
+    <section class="slide" id="slide-4" aria-label="Slide 4 of 8">
+      <div class="slide-kicker"><span>04</span><span>TECHNICAL ANALYSIS</span></div>
+      <h2>How does the system behave?</h2>
+      <p class="lead">[Explain the relevant system components and how they interact. Keep the diagram specific to the task.]</p>
+      <div class="diagram">
+        <div class="diagram-node"><span>01</span><strong>[Component / actor]</strong><small>[Role or responsibility]</small></div>
+        <div class="diagram-link"><i></i><span>[input / action]</span></div>
+        <div class="diagram-node highlight"><span>02</span><strong>[Component / boundary]</strong><small>[Role or responsibility]</small></div>
+        <div class="diagram-link"><i></i><span>[output / effect]</span></div>
+        <div class="diagram-node"><span>03</span><strong>[Outcome / target]</strong><small>[Expected or observed result]</small></div>
+      </div>
+      <div class="analysis-callout"><span class="callout-icon">↳</span><p><strong>Analysis:</strong> [Explain the most important interaction, failure point, or security boundary.]</p></div>
+      <p class="bottom-note">Replace the generic flow with a diagram that directly supports your argument.</p>
+    </section>
+
+    <section class="slide" id="slide-5" aria-label="Slide 5 of 8">
+      <div class="slide-kicker"><span>05</span><span>ROOT CAUSE & FAILURE MODES</span></div>
+      <h2>Why could this fail?</h2>
+      <p class="lead">[Identify the underlying causes, not just the visible symptoms.]</p>
+      <div class="cause-layout">
+        <div class="cause-main"><span class="panel-index">PRIMARY FAILURE MODE</span><h3>[Name the central failure mode]</h3><p>[Explain the causal chain: trigger → system behaviour → consequence.]</p><div class="cause-tag">[Evidence that supports this explanation]</div></div>
+        <div class="cause-secondary"><div><span>RISK 01</span><p>[Related risk or contributing factor]</p></div><div><span>RISK 02</span><p>[Related risk or contributing factor]</p></div><div><span>UNCERTAINTY</span><p>[What cannot yet be concluded?]</p></div></div>
+      </div>
+      <p class="bottom-note">Avoid claiming causation when the evidence supports only correlation or a plausible hypothesis.</p>
+    </section>
+
+    <section class="slide" id="slide-6" aria-label="Slide 6 of 8">
+      <div class="slide-kicker"><span>06</span><span>RECOMMENDED SOLUTION</span></div>
+      <h2>What should change?</h2>
+      <p class="lead">[Present the smallest set of changes that meaningfully reduces the identified risk.]</p>
+      <div class="solution-list">
+        <div class="solution-row"><span class="solution-number">01</span><div><h3>[Recommendation one]</h3><p>[What to implement, where it applies, and why it addresses the cause.]</p></div><span class="priority">PRIORITY 1</span></div>
+        <div class="solution-row"><span class="solution-number">02</span><div><h3>[Recommendation two]</h3><p>[What to implement, where it applies, and why it addresses the cause.]</p></div><span class="priority">PRIORITY 2</span></div>
+        <div class="solution-row"><span class="solution-number">03</span><div><h3>[Recommendation three]</h3><p>[What to implement, where it applies, and why it addresses the cause.]</p></div><span class="priority">PRIORITY 3</span></div>
+      </div>
+      <p class="bottom-note">Tie every recommendation to a specific failure mode or piece of evidence.</p>
+    </section>
+
+    <section class="slide" id="slide-7" aria-label="Slide 7 of 8">
+      <div class="slide-kicker"><span>07</span><span>VALIDATION & LIMITATIONS</span></div>
+      <h2>How would we know it works?</h2>
+      <p class="lead">[Describe how you would test the recommendations and what could still go wrong.]</p>
+      <div class="validation-grid">
+        <article class="panel"><span class="panel-index">TEST</span><h3>[Evaluation method]</h3><p>[Test setup, scenarios, and what the test should measure.]</p></article>
+        <article class="panel"><span class="panel-index">SUCCESS SIGNAL</span><h3>[Measurable outcome]</h3><p>[What observable result would demonstrate improvement?]</p></article>
+        <article class="panel warning-panel"><span class="panel-index">LIMITATION</span><h3>[Residual risk]</h3><p>[What remains uncertain, costly, or outside the proposed solution?]</p></article>
+      </div>
+      <div class="analysis-callout"><span class="callout-icon">!</span><p><strong>Open question:</strong> [Name the most important unanswered question or next experiment.]</p></div>
+      <p class="bottom-note">A good proposal includes a way to discover when it is not working.</p>
+    </section>
+
+    <section class="slide" id="slide-8" aria-label="Slide 8 of 8">
+      <div class="slide-kicker"><span>08</span><span>CONCLUSION</span></div>
+      <div class="closing-layout">
+        <div><p class="eyebrow">THE TAKEAWAY</p><h2 class="closing-title">[One clear<br><em>conclusion.</em>]</h2><p class="lead">[In two or three sentences, state what matters most and why your recommendation follows from the evidence.]</p></div>
+        <div class="closing-card"><span class="panel-index">IN ONE MINUTE</span><div><small>THE PROBLEM</small><strong>[Core problem]</strong></div><div><small>THE CHANGE</small><strong>[Most important action]</strong></div><div><small>THE BENEFIT</small><strong>[Expected improvement]</strong></div></div>
+      </div>
+      <p class="bottom-note">Thank you · Questions</p>
+    </section>
+  </main>
+
+  <footer class="controls">
+    <div class="progress-wrap"><div class="progress-track"><div class="progress-fill" id="progress"></div></div><span class="counter" id="counter">01 <b>/</b> 08</span></div>
+    <div class="nav-controls"><button class="nav-button" id="prev" type="button" aria-label="Previous slide" disabled>←</button><div class="dots" id="dots" aria-label="Choose slide"></div><button class="nav-button next" id="next" type="button" aria-label="Next slide">→</button></div>
+    <div class="keyboard-hint">USE <kbd>←</kbd> <kbd>→</kbd> TO NAVIGATE</div>
+  </footer>
+  <noscript><p class="noscript">JavaScript is required for slide navigation. You can still scroll through all slides.</p></noscript>
+</body>
+</html>
