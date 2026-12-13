@@ -7,8 +7,10 @@
   const progress = document.getElementById("progress");
   const dots = document.getElementById("dots");
   const fullscreen = document.getElementById("fullscreen");
+  const scan = document.getElementById("scan");
   let current = 0;
   let touchStartX = null;
+  let firstRender = true;
 
   slides.forEach((slide, index) => {
     const dot = document.createElement("button");
@@ -23,6 +25,19 @@
     const oldIndex = current;
     current = Math.max(0, Math.min(index, slides.length - 1));
     const direction = current >= oldIndex ? "forward" : "backward";
+    const changed = current !== oldIndex;
+
+    if (changed && !firstRender) {
+      const leaving = slides[oldIndex];
+      leaving.classList.remove("leave-forward", "leave-backward");
+      void leaving.offsetWidth;
+      leaving.classList.add(`leave-${direction}`);
+      setTimeout(() => leaving.classList.remove("leave-forward", "leave-backward"), 720);
+      scan.classList.remove("run-forward", "run-backward");
+      void scan.offsetWidth;
+      scan.classList.add(`run-${direction}`);
+    }
+    firstRender = false;
 
     slides.forEach((slide, i) => {
       const active = i === current;
@@ -83,6 +98,57 @@
     }
   });
 
+  // Animated neural-network background
+  const canvas = document.getElementById("bg-net");
+  const ctx = canvas.getContext("2d");
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let points = [];
+  function resize() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = innerWidth * dpr;
+    canvas.height = innerHeight * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const count = Math.round(Math.min(90, (innerWidth * innerHeight) / 16000));
+    points = Array.from({ length: count }, () => ({
+      x: Math.random() * innerWidth,
+      y: Math.random() * innerHeight,
+      vx: (Math.random() - 0.5) * 0.35,
+      vy: (Math.random() - 0.5) * 0.35,
+      r: Math.random() * 1.6 + 0.6,
+      amber: Math.random() < 0.08
+    }));
+  }
+  function draw() {
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    for (let i = 0; i < points.length; i++) {
+      const a = points[i];
+      a.x += a.vx; a.y += a.vy;
+      if (a.x < 0 || a.x > innerWidth) a.vx *= -1;
+      if (a.y < 0 || a.y > innerHeight) a.vy *= -1;
+      for (let j = i + 1; j < points.length; j++) {
+        const b = points[j];
+        const d = Math.hypot(a.x - b.x, a.y - b.y);
+        if (d < 140) {
+          ctx.strokeStyle = `rgba(56,225,255,${(1 - d / 140) * 0.22})`;
+          ctx.lineWidth = 1;
+          ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+        }
+      }
+      ctx.fillStyle = a.amber ? "rgba(255,181,71,.9)" : "rgba(124,240,255,.85)";
+      ctx.shadowColor = a.amber ? "#ffb547" : "#38e1ff";
+      ctx.shadowBlur = 8;
+      ctx.beginPath(); ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2); ctx.fill();
+      ctx.shadowBlur = 0;
+    }
+    if (!reduceMotion) requestAnimationFrame(draw);
+  }
+  resize();
+  addEventListener("resize", resize);
+  draw();
+
   const initial = Number(location.hash.replace("#slide-", ""));
   showSlide(Number.isInteger(initial) && initial > 0 ? initial - 1 : 0);
+  const resetScroll = () => window.scrollTo(0, 0);
+  resetScroll();
+  addEventListener("load", resetScroll);
 })();

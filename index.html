@@ -3,22 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#040b1a">
   <meta name="description" content="M3 Fellowship take-home assessment presentation by Antiqa Jalilova.">
   <title>M3 Fellowship | Antiqa Jalilova</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
+  <canvas id="bg-net" aria-hidden="true"></canvas>
+  <div class="bg-glow" aria-hidden="true"></div>
   <header class="topbar">
     <a class="brand" href="#slide-1"><span class="brand-mark">M3</span><span>M3 FELLOWSHIP</span></a>
     <div class="top-actions"><span class="deck-label">TAKE-HOME ASSESSMENT</span><span class="author-chip">ANTIQA JALILOVA</span><button class="icon-button" id="fullscreen" type="button" aria-label="Toggle fullscreen">⛶</button></div>
   </header>
 
   <main class="stage" id="stage" aria-live="polite">
+    <div class="scan-sweep" id="scan" aria-hidden="true"></div>
     <section class="slide cover active" id="slide-1" aria-label="Slide 1 of 8">
       <div class="cover-copy">
         <span class="eyebrow"><i></i> M3 FELLOWSHIP · DECEMBER 2026</span>
@@ -26,38 +29,31 @@
         <p class="cover-intro">An evidence-led analysis of system behaviour, security risks, and practical safeguards.</p>
         <div class="cover-byline"><strong>ANTIQA JALILOVA</strong><span></span><small>TAKE-HOME PRESENTATION</small></div>
       </div>
-      <div class="hero-robot" aria-label="Illustration of an artificial intelligence robot">
-        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
-        <svg class="robot-svg" viewBox="0 0 430 430" role="img" aria-label="Friendly white robot with blue circuit details">
+      <div class="hero-robot" aria-label="Illustration of an AI head made of circuit lines">
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><div class="hero-core"></div>
+        <svg class="robot-svg ai-head" viewBox="0 0 420 440" role="img" aria-label="Glowing AI profile with circuit brain">
           <defs>
-            <linearGradient id="robotShell" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dceeff"/></linearGradient>
-            <linearGradient id="robotBlue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5fc9f5"/><stop offset="1" stop-color="#246bc5"/></linearGradient>
-            <filter id="robotShadow"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#6ba9df" flood-opacity=".22"/></filter>
+            <linearGradient id="headFill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f3a6e" stop-opacity=".85"/><stop offset="1" stop-color="#061633" stop-opacity=".2"/></linearGradient>
+            <linearGradient id="headStroke" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7cf0ff"/><stop offset="1" stop-color="#3b8bff"/></linearGradient>
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
-          <g class="robot-float" filter="url(#robotShadow)">
-            <path d="M119 281 Q75 296 71 357 Q68 379 91 383 L142 385 L164 326Z" fill="url(#robotShell)" stroke="#b5d8f4" stroke-width="5"/>
-            <path d="M311 281 Q355 296 359 357 Q362 379 339 383 L288 385 L266 326Z" fill="url(#robotShell)" stroke="#b5d8f4" stroke-width="5"/>
-            <rect x="127" y="250" width="176" height="137" rx="62" fill="url(#robotShell)" stroke="#b5d8f4" stroke-width="5"/>
-            <rect x="155" y="276" width="120" height="82" rx="34" fill="#eaf6ff"/>
-            <path d="M178 319h25m25 0h25" stroke="#62aee8" stroke-width="7" stroke-linecap="round"/>
-            <rect x="86" y="87" width="258" height="205" rx="88" fill="url(#robotShell)" stroke="#a9cfee" stroke-width="6"/>
-            <rect x="112" y="119" width="206" height="139" rx="61" fill="#173e6b"/>
-            <rect x="127" y="134" width="176" height="109" rx="48" fill="#dff3ff"/>
-            <ellipse cx="169" cy="185" rx="13" ry="18" fill="#2b82cf" class="robot-eye"/>
-            <ellipse cx="261" cy="185" rx="13" ry="18" fill="#2b82cf" class="robot-eye"/>
-            <path d="M188 215 Q215 238 242 215" fill="none" stroke="#4b9cdb" stroke-width="6" stroke-linecap="round"/>
-            <path d="M215 87V55" stroke="#8dbfe8" stroke-width="8" stroke-linecap="round"/>
-            <circle cx="215" cy="45" r="17" fill="url(#robotBlue)"/>
-            <path d="M86 169H60M344 169h26" stroke="#8dbfe8" stroke-width="10" stroke-linecap="round"/>
-            <circle cx="57" cy="169" r="13" fill="#55b8ed"/><circle cx="373" cy="169" r="13" fill="#55b8ed"/>
-            <path d="M112 151l-25-20m231 20 25-20M140 278l-19 24m169-24 19 24" stroke="#54a9e2" stroke-width="5" stroke-linecap="round"/>
-            <circle cx="145" cy="153" r="5" fill="#fff"/><circle cx="285" cy="153" r="5" fill="#fff"/>
+          <path class="head-shape" d="M120 430C120 380 110 350 95 320C70 280 60 230 70 180C85 100 150 50 225 55C300 60 345 115 345 175C345 195 340 205 348 220L372 262C377 271 372 278 362 279L350 280C352 292 350 300 344 304C350 310 349 318 342 322C346 336 338 350 320 352C300 354 282 352 275 360C268 372 268 400 272 430" fill="url(#headFill)" stroke="url(#headStroke)" stroke-width="3" filter="url(#glow)"/>
+          <g class="brain-circuits" fill="none" stroke="#5fe6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+            <path d="M110 190h40l20-20h45l15 15h40"/>
+            <path d="M120 150h30l18-18h50l12 12h45"/>
+            <path d="M105 230h55l15 15h50l20-20h40"/>
+            <path d="M150 105v25m40-45v47m60-38v30l15 15"/>
+            <path d="M130 270h35l15-15h35m15 0h35l10 10"/>
+            <path d="M175 170v75m45-100v100m50-60v35"/>
+            <path d="M160 300v40l-15 15v70m60-125v50l15 15v60"/>
           </g>
-          <g class="circuit-lines" fill="none" stroke="#54a9e2" stroke-width="3" stroke-linecap="round">
-            <path d="M42 90h45l20 20M340 91h-35l-18 18M45 280h44l18-18M384 281h-40l-18-18"/>
-            <path d="M61 90v-20m279 21v-22M45 280v25m339-24v26"/>
+          <g class="brain-nodes" filter="url(#glow)">
+            <circle cx="110" cy="190" r="4"/><circle cx="270" cy="185" r="4"/><circle cx="120" cy="150" r="4"/><circle cx="275" cy="144" r="4"/>
+            <circle cx="105" cy="230" r="4"/><circle cx="285" cy="225" r="4"/><circle cx="150" cy="105" r="4"/><circle cx="190" cy="85" r="4"/>
+            <circle cx="265" cy="107" r="4"/><circle cx="130" cy="270" r="4"/><circle cx="285" cy="265" r="4"/><circle cx="220" cy="145" r="5" class="amber"/>
+            <circle cx="175" cy="245" r="5" class="amber"/><circle cx="270" cy="160" r="3"/><circle cx="160" cy="300" r="4"/><circle cx="205" cy="300" r="4"/>
           </g>
-          <g fill="#4c9dd9"><circle cx="42" cy="90" r="5"/><circle cx="340" cy="91" r="5"/><circle cx="45" cy="280" r="5"/><circle cx="384" cy="281" r="5"/></g>
+          <circle class="eye-glow" cx="318" cy="200" r="6"/>
         </svg>
         <div class="floating-label label-top"><b>01</b><span>ANALYSE</span></div>
         <div class="floating-label label-bottom"><b>02</b><span>IMPROVE</span></div>
@@ -144,17 +140,14 @@
     <section class="slide closing" id="slide-8" aria-label="Slide 8 of 8">
       <div class="closing-robot">
         <div class="closing-halo"></div>
-        <svg viewBox="0 0 300 330" role="img" aria-label="Robot illustration">
-          <defs><linearGradient id="closeShell" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b7dcfa"/></linearGradient></defs>
-          <g class="closing-bot">
-            <rect x="57" y="58" width="186" height="160" rx="68" fill="url(#closeShell)" stroke="#91c6ef" stroke-width="5"/>
-            <rect x="77" y="80" width="146" height="116" rx="48" fill="#174c82"/>
-            <circle cx="119" cy="132" r="11" fill="#83d8ff"/><circle cx="181" cy="132" r="11" fill="#83d8ff"/>
-            <path d="M128 166q22 18 44 0" stroke="#83d8ff" stroke-width="6" fill="none" stroke-linecap="round"/>
-            <path d="M150 58V32" stroke="#a8d7fa" stroke-width="7" stroke-linecap="round"/><circle cx="150" cy="24" r="13" fill="#68c6f4"/>
-            <path d="M57 130H34m209 0h23" stroke="#9bcdf1" stroke-width="9" stroke-linecap="round"/>
-            <rect x="87" y="213" width="126" height="96" rx="42" fill="url(#closeShell)" stroke="#91c6ef" stroke-width="5"/>
-            <path d="M120 253h60" stroke="#65afe7" stroke-width="7" stroke-linecap="round"/>
+        <svg viewBox="0 0 300 300" role="img" aria-label="Glowing AI core">
+          <defs><radialGradient id="coreFill"><stop stop-color="#bff7ff"/><stop offset=".35" stop-color="#38e1ff"/><stop offset="1" stop-color="#1b4fd6" stop-opacity="0"/></radialGradient>
+          <filter id="glow2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+          <g class="closing-bot" filter="url(#glow2)">
+            <circle cx="150" cy="150" r="54" fill="url(#coreFill)"/>
+            <g class="core-ring" fill="none" stroke="#5fe6ff" stroke-width="2"><circle cx="150" cy="150" r="80" stroke-dasharray="6 10"/><circle cx="150" cy="150" r="104" stroke-opacity=".5" stroke-dasharray="40 14"/></g>
+            <g fill="none" stroke="#7cf0ff" stroke-width="2" stroke-linecap="round" class="core-lines"><path d="M150 96V30h40M150 204v66h-40M96 150H30v-40M204 150h66v40M112 112 70 70M188 188l42 42"/></g>
+            <g fill="#7cf0ff"><circle cx="190" cy="30" r="5"/><circle cx="110" cy="270" r="5"/><circle cx="30" cy="110" r="5"/><circle cx="270" cy="190" r="5"/><circle cx="70" cy="70" r="5" fill="#ffb547"/><circle cx="230" cy="230" r="5" fill="#ffb547"/></g>
           </g>
         </svg>
       </div>
