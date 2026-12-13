@@ -22,6 +22,8 @@
     slides.forEach((slide, i) => {
       const active = i === current;
       slide.classList.toggle("active", active);
+      slide.classList.remove("replay");
+      if (active) { void slide.offsetWidth; slide.classList.add("replay"); }
       slide.setAttribute("aria-hidden", String(!active));
       slide.setAttribute("tabindex", active ? "0" : "-1");
       dots.children[i].classList.toggle("active", active);
