@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="styles.css?v=9">
   <script src="script.js?v=5" defer></script>
 </head>
 <body>
@@ -89,6 +89,7 @@
         </div><span class="flow-arr">→</span>
         <div class="flow-box">External system</div>
       </div>
+      <div class="insight-strip blind"><span class="insight-mark">!</span><p><strong>Blind spot:</strong> AISI's controls watch the model, but they do not require explicit permission for each external action.</p></div>
       <p class="note">The authorization layer is my proposed additional layer, not a description of AISI's existing architecture. Source: UK AISI.</p>
     </section>
 
@@ -143,12 +144,19 @@
       </section>
 
     <section class="slide" id="deck-8" aria-label="Slide 8 of 8">
-      <div class="slide-heading"><span class="section-number">07</span><div><p class="eyebrow">CONCLUSION</p><h2>Conclusion</h2></div></div>
-      <ul class="plain-list conclusion">
-        <li>Monitoring observes AI actions.</li>
-        <li><strong>Authorization controls AI actions.</strong></li>
-        <li>Every external action needs clear permission.</li>
-      </ul>
+      <div class="slide-heading"><span class="section-number">07</span><div><p class="eyebrow">CONCLUSION</p><h2>Conclusion and Limitations</h2></div></div>
+      <div class="two-col">
+        <ul class="plain-list conclusion">
+          <li>Monitoring observes AI actions.</li>
+          <li><strong>Authorization controls AI actions.</strong></li>
+          <li>Every external action needs clear permission.</li>
+        </ul>
+        <div class="col-card limits"><h3>Limitations</h3><ul class="plain-list">
+          <li>It cannot stop harmful actions inside an approved scope.</li>
+          <li>The gateway itself could be bypassed — this must be tested.</li>
+          <li>Bad rules can block safe actions or miss unsafe ones.</li>
+        </ul></div>
+      </div>
       <div class="closing-footer">ANTIQA JALILOVA <span>·</span> M3 FELLOWSHIP · THANK YOU</div>
     </section>
   </main>
