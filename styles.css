@@ -186,3 +186,68 @@ kbd{padding:2px 5px;border:1px solid var(--line);border-radius:3px;background:#f
  *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 .slide:focus{outline:none}
+
+/* ScopeBound content */
+.slide-heading{margin-bottom:26px}
+.plain-list{margin:0;padding-left:20px;color:var(--text);font-size:17px;line-height:1.5}
+.plain-list li{margin-bottom:10px}
+.plain-list li::marker{color:var(--ink)}
+.cover h1{margin-bottom:10px}
+.cover-sub{margin:0 0 26px;color:var(--ink);font-size:clamp(18px,2vw,24px);font-weight:600;line-height:1.35}
+.cover-points{margin-bottom:30px}
+.flow-row,.layer-diagram{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.flow-box{padding:12px 16px;border:2px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink);font-size:14px;font-weight:700}
+.flow-box.strong{background:var(--ink);color:#fff}
+.flow-arr{color:var(--ink);font-size:20px;font-weight:700}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.three-col{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.col-card{padding:20px 22px;border:1px solid var(--line);border-top:3px solid var(--ink);border-radius:4px;background:var(--soft)}
+.col-card.accent{border-top-color:var(--accent)}
+.col-card h3{margin-bottom:14px;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+.col-card .plain-list{font-size:15px}
+.compare{width:100%;border-collapse:collapse;font-size:15px}
+.compare th{padding:10px 12px;border-bottom:2px solid var(--ink);color:var(--ink);font-size:12px;letter-spacing:.08em;text-align:left;text-transform:uppercase}
+.compare td{padding:12px;border-bottom:1px solid var(--line);color:var(--text)}
+.compare td.bad{color:#b91c1c;font-weight:600}
+.layer-diagram{margin-top:24px}
+.layer-stack{display:flex;flex-direction:column;gap:6px}
+.layer{padding:9px 14px;border-radius:4px;font-size:13px;font-weight:700}
+.layer.existing{border:1px dashed #888;color:var(--muted);background:#fff}
+.layer.proposed{border:2px solid var(--accent);color:var(--accent);background:#eef2fd}
+.arch{width:100%;height:auto;max-height:430px}
+.arch .node rect{fill:#fff;stroke:#111;stroke-width:2}
+.arch .node.main rect{fill:#f6f6f4;stroke-width:2.5}
+.arch .node.ok rect{stroke:#15803d;fill:#f0fdf4}
+.arch .node.no rect{stroke:#b91c1c;fill:#fef2f2}
+.arch .node.log rect{stroke-dasharray:6 4}
+.arch text{font-family:var(--sans);font-size:17px;font-weight:700;fill:#111;text-anchor:middle}
+.arch text.sub{font-size:13px;font-weight:500;fill:#555}
+.arch text.chk{font-size:16px;font-weight:600;text-anchor:start}
+.arch text.lbl{font-size:12px;font-weight:600}
+.arch .g{fill:#15803d;stroke:#15803d}.arch .r{fill:#b91c1c;stroke:#b91c1c}
+.arch text.g{stroke:none}.arch text.r{stroke:none}
+.arch .ln{fill:none;stroke:#111;stroke-width:2}
+.arch .ln.g{stroke:#15803d}.arch .ln.r{stroke:#b91c1c}
+.arch .ln.dash{stroke:#888;stroke-dasharray:5 5}
+.checks{font-size:17px}
+.checks li:last-child{color:#b91c1c;font-weight:700}
+.repo-compare{display:flex;flex-direction:column;gap:14px}
+.repo{position:relative;padding:18px 20px;border:2px solid;border-radius:6px}
+.repo.ok{border-color:#15803d;background:#f0fdf4}
+.repo.no{border-color:#b91c1c;background:#fef2f2}
+.repo h3{margin:6px 0 4px}
+.repo p{margin:0;font-size:14px}
+.repo .tag{font-size:11px;font-weight:800;letter-spacing:.14em}
+.repo.ok .tag{color:#15803d}.repo.no .tag{color:#b91c1c}
+.plan-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:26px;align-items:start}
+.hour-row{display:grid;grid-template-columns:52px 1fr;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hour-row b{color:var(--ink);font-size:18px}
+.hour-bar{display:flex;gap:4px;height:10px;margin-top:16px}
+.hour-bar i{background:var(--ink);border-radius:2px}
+.hour-bar i:nth-child(even){background:#888}
+.side-lists{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.side-lists .col-card{padding:16px}
+.side-lists .plain-list{font-size:13px}
+.side-lists .plain-list li{margin-bottom:6px}
+@media(max-width:850px){.two-col,.plan-grid{grid-template-columns:1fr;gap:16px}}
+@media(max-width:620px){.three-col,.side-lists{grid-template-columns:1fr;gap:10px}.plain-list{font-size:14px}.col-card .plain-list{font-size:13px}.flow-box{font-size:12px;padding:8px 10px}.compare{font-size:12px}.slide{overflow-y:auto;justify-content:flex-start}}
