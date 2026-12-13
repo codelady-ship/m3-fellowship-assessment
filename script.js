@@ -6,7 +6,7 @@
   const progress = document.getElementById("progress");
   const dots = document.getElementById("dots");
   const fullscreen = document.getElementById("fullscreen");
-  let current = 0;
+  let current = 0;\n  let touchStartX = null;
 
   slides.forEach((slide, index) => {
     const dot = document.createElement("button");
@@ -35,6 +35,14 @@
     progress.style.width = `${((current + 1) / slides.length) * 100}%`;
     history.replaceState(null, "", `#slide-${current + 1}`);
   }
+
+  stage.addEventListener("touchstart", event => { touchStartX = event.changedTouches[0].screenX; }, {passive:true});
+  stage.addEventListener("touchend", event => {
+    if (touchStartX === null) return;
+    const delta = event.changedTouches[0].screenX - touchStartX;
+    if (Math.abs(delta) > 55) showSlide(current + (delta < 0 ? 1 : -1));
+    touchStartX = null;
+  }, {passive:true});
 
   previous.addEventListener("click", () => showSlide(current - 1));
   next.addEventListener("click", () => showSlide(current + 1));
