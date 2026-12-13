@@ -139,7 +139,7 @@ p{line-height:1.6}
 .keyboard-hint{color:var(--muted);font-size:9px;font-weight:600;letter-spacing:.1em}
 kbd{padding:2px 5px;border:1px solid var(--line);border-radius:3px;background:#fff;color:var(--ink)}
 
-@media(max-width:850px){
+@media(max-width:620px){
  body{overflow:auto}
  .topbar{height:56px;padding:0 4vw}.deck-label,.keyboard-hint{display:none}
  .stage{width:94vw;height:calc(100vh - 124px);min-height:560px;margin:70px auto 58px}
@@ -222,7 +222,7 @@ kbd{padding:2px 5px;border:1px solid var(--line);border-radius:3px;background:#f
 .side-lists .col-card{padding:16px}
 .side-lists .plain-list{font-size:13px}
 .side-lists .plain-list li{margin-bottom:6px}
-@media(max-width:850px){.two-col,.plan-grid{grid-template-columns:1fr;gap:16px}}
+@media(max-width:620px){.two-col,.plan-grid{grid-template-columns:1fr;gap:16px}}
 @media(max-width:620px){.three-col,.side-lists{grid-template-columns:1fr;gap:10px}.plain-list{font-size:14px}.col-card .plain-list{font-size:13px}.flow-box{font-size:12px;padding:8px 10px}.compare{font-size:12px}.slide{overflow-y:auto;justify-content:flex-start}}
 
 /* Transitions & animations */
@@ -275,3 +275,34 @@ kbd{padding:2px 5px;border:1px solid var(--line);border-radius:3px;background:#f
 .layer-stack{flex:1;max-width:620px}
 .layer{font-weight:500;line-height:1.4}
 .layer b{font-weight:800}
+
+/* Fixed 16:9 canvas scaled to fit the window (desktop/tablet) */
+@media(min-width:621px){
+ .stage{position:fixed;left:50%;top:calc(60px + (100vh - 120px) / 2);width:1280px;height:720px;min-height:0;margin:0;transform:translate(-50%,-50%) scale(var(--k,1));transform-origin:center}
+}
+.note{margin:10px 0 0;color:var(--muted);font-size:12px;font-style:italic}
+#deck-3 .slide-heading{margin-bottom:18px}
+#deck-3 .plain-list li{margin-bottom:6px}
+#deck-3 .layer-diagram{margin-top:16px}
+@media(min-width:621px){
+ h2{font-size:44px}
+ .eyebrow{font-size:13px}
+ .section-number{flex-basis:52px;height:52px;font-size:18px}
+ .plain-list{font-size:21px}
+ .col-card h3{font-size:17px}
+ .col-card .plain-list{font-size:19px}
+ .compare{font-size:19px}.compare th{font-size:14px}
+ .lead{font-size:20px}
+ .flow-box{font-size:17px}
+ .layer{font-size:15px}
+ .repo h3{font-size:21px}.repo p{font-size:16px}.repo .tag{font-size:13px}
+ .hour-row{font-size:20px;padding:12px 0}.hour-row b{font-size:22px}
+ .side-lists .plain-list{font-size:16px}.side-lists .col-card h3{font-size:15px}
+ .bottom-caption,.note{font-size:14px}
+ .cover-sub{font-size:28px}
+ #deck-3 h2{font-size:38px}
+ #deck-3 .plain-list{font-size:17px}
+ #deck-3 .plain-list li small{font-size:14px}
+ #deck-3 .col-card{padding:16px 20px}
+ #deck-3 .layer{font-size:14px;padding:7px 12px}
+}

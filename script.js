@@ -94,6 +94,15 @@
     }
   });
 
+  function fitStage() {
+    if (innerWidth <= 620) { stage.style.removeProperty("--k"); return; }
+    const k = Math.min((innerWidth - 32) / 1280, (innerHeight - 120 - 24) / 720);
+    stage.style.setProperty("--k", k.toFixed(4));
+  }
+  fitStage();
+  addEventListener("resize", fitStage);
+  document.addEventListener("fullscreenchange", fitStage);
+
   const initial = Number(location.hash.replace("#slide-", ""));
   showSlide(Number.isInteger(initial) && initial > 0 ? initial - 1 : 0);
   const resetScroll = () => window.scrollTo(0, 0);
